@@ -5,7 +5,7 @@
 }:
 
 let
-  version = "0.176.0";
+  version = "0.177.1";
   repo = "openai/codex";
 
   platformMap = {
@@ -16,17 +16,17 @@ let
   };
 
   hashes = {
-    "x86_64-unknown-linux-musl" = "0xxcr62yma35svs67ihp5y4gkawsl2q2syjb4zbgqnpisc6321hv";
-    "aarch64-unknown-linux-musl" = "0l56b4wg3mvrn98mh7gkc46skax0dm1szbh13bzz8d93di96mjaa";
-    "x86_64-apple-darwin" = "0vkhxlgl070l5rjgwvz6a4km8n5fgpphpb28vs6knpva9mp4bs6k";
-    "aarch64-apple-darwin" = "0lr4kza0izxsdp3jrhhdkc0hh6lxi5df7lv5fqda7gnnlzkvjfl4";
+    "x86_64-unknown-linux-musl" = "1malw404kdhhzad15ihrvr5bkjszkjdpjr5slqm7md43zz1ya103";
+    "aarch64-unknown-linux-musl" = "11l1spmvjdfydx7z9nylvja7zmzr89q8zs45g3nqmnfn20b2sbp6";
+    "x86_64-apple-darwin" = "1zzkg0l1s4h1m4k53s2ra6c56v8d1d5lsn40lrbh332pv4l7ybij";
+    "aarch64-apple-darwin" = "0z5wkmxsjjv0sk1x9vi2m6wn4kb4q4hyawy7cn8nvbv0qbll01ps";
   };
 
   codeModeHostHashes = {
-    "x86_64-unknown-linux-musl" = "1l0g0yw2gfyz6v5h3h5jwda8pcbdlcpxnryf4iiiy3a0l4pczws6";
-    "aarch64-unknown-linux-musl" = "0zvyxsccgljd8awgnjl169wb2sgannhn52n530zs337gqrwalw42";
-    "x86_64-apple-darwin" = "1rvhzigw0b3sbi7jw36c8f2csgimv0h5ycx1dx2fddfy5zvzyyvh";
-    "aarch64-apple-darwin" = "0082qdkvzip2nv7yn0s3r605qzqar767b5zhhsa6lz5r2pwp792n";
+    "x86_64-unknown-linux-musl" = "0ddinqg22z8k6vrgv3kapyxj2k1dnhidap14hnlq7fss74n76yxv";
+    "aarch64-unknown-linux-musl" = "019vcyv976s6i2ygdw8ggjydykh2xwn9w1nrb7r6h15y3pfybw01";
+    "x86_64-apple-darwin" = "18278rijy3lr1bjjcrnnp4s7kpi6fwdjm49gimbrakhzp7jdk5d4";
+    "aarch64-apple-darwin" = "1s6sxxpa8vb2pjklk6v5jq907vn8dlwyppw0arsbxh6kqmmgvqy9";
   };
 
   platform = platformMap.${stdenv.hostPlatform.system}
